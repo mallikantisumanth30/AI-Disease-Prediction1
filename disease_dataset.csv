@@ -1,0 +1,121 @@
+Fever,Cough,Headache,Fatigue,SoreThroat,Disease
+0,1,0,1,0,Viral Infection
+0,0,1,1,0,Migraine
+1,0,1,1,1,Migraine
+0,1,0,1,0,Viral Infection
+0,0,1,1,1,Migraine
+1,1,0,0,1,Flu
+1,0,1,0,0,Viral Infection
+0,0,1,0,1,Viral Infection
+1,0,0,0,0,Healthy
+1,0,0,1,1,Viral Infection
+0,0,1,0,1,Viral Infection
+1,0,1,0,0,Viral Infection
+0,0,0,0,1,Healthy
+0,1,0,0,1,Viral Infection
+1,1,0,0,1,Flu
+0,0,1,0,1,Viral Infection
+1,0,0,1,1,Viral Infection
+1,0,0,0,0,Healthy
+0,1,0,1,0,Viral Infection
+0,0,0,1,1,Viral Infection
+1,1,0,1,1,Flu
+1,0,0,1,0,Viral Infection
+0,1,0,1,1,Viral Infection
+0,0,0,0,0,Healthy
+1,0,0,0,0,Healthy
+1,0,1,1,0,Migraine
+0,0,0,1,0,Healthy
+1,0,1,1,0,Migraine
+0,0,1,1,1,Migraine
+1,0,1,1,0,Migraine
+0,1,0,1,0,Viral Infection
+1,1,1,0,0,Flu
+1,0,1,1,1,Migraine
+1,0,1,0,0,Viral Infection
+1,0,1,1,1,Migraine
+1,0,0,1,0,Viral Infection
+1,1,0,0,1,Flu
+0,1,0,1,1,Viral Infection
+0,1,1,1,0,Migraine
+1,1,1,1,1,Flu
+0,0,0,1,0,Healthy
+0,0,0,1,0,Healthy
+0,1,1,0,0,Viral Infection
+1,1,0,1,0,Flu
+0,1,0,1,1,Viral Infection
+0,1,1,1,1,Migraine
+1,1,1,0,1,Flu
+0,1,0,1,0,Viral Infection
+0,1,1,1,1,Migraine
+0,0,0,1,0,Healthy
+0,1,0,1,1,Viral Infection
+1,1,0,0,1,Flu
+0,0,1,1,0,Migraine
+1,0,0,0,1,Viral Infection
+1,1,0,0,1,Flu
+0,1,1,1,0,Migraine
+1,1,0,1,0,Flu
+0,1,0,1,1,Viral Infection
+1,0,0,1,0,Viral Infection
+0,0,0,0,1,Healthy
+0,0,1,1,0,Migraine
+0,0,0,1,0,Healthy
+1,1,0,1,1,Flu
+0,1,1,1,1,Migraine
+0,1,1,0,1,Viral Infection
+0,1,1,0,0,Viral Infection
+1,1,0,1,0,Flu
+0,0,1,0,0,Healthy
+0,0,0,0,1,Healthy
+0,1,0,0,0,Healthy
+0,0,0,0,0,Healthy
+1,1,1,0,1,Flu
+0,0,0,1,1,Viral Infection
+1,1,0,1,1,Flu
+0,0,0,0,0,Healthy
+0,0,0,0,1,Healthy
+1,1,1,0,1,Flu
+0,1,1,0,0,Viral Infection
+0,0,1,0,1,Viral Infection
+1,1,0,1,0,Flu
+0,1,0,1,0,Viral Infection
+1,0,1,0,0,Viral Infection
+1,1,1,0,1,Flu
+1,0,0,0,1,Viral Infection
+0,0,0,0,0,Healthy
+1,1,1,0,1,Flu
+1,1,0,0,1,Flu
+0,1,0,1,1,Viral Infection
+1,0,0,1,1,Viral Infection
+1,0,0,0,0,Healthy
+1,0,0,1,1,Viral Infection
+1,1,1,0,0,Flu
+0,0,1,0,0,Healthy
+0,1,1,0,1,Viral Infection
+0,1,0,1,1,Viral Infection
+1,0,1,0,0,Viral Infection
+0,0,1,0,1,Viral Infection
+0,1,1,0,1,Viral Infection
+0,1,0,0,1,Viral Infection
+1,1,1,0,1,Flu
+0,1,0,0,0,Healthy
+1,1,0,0,0,Flu
+0,1,0,0,1,Viral Infection
+0,0,0,1,0,Healthy
+1,1,0,0,0,Flu
+1,1,0,1,0,Flu
+0,1,0,0,1,Viral Infection
+1,1,0,1,1,Flu
+1,0,0,0,1,Viral Infection
+1,0,1,1,0,Migraine
+1,1,0,1,1,Flu
+1,1,1,0,0,Flu
+0,0,1,0,0,Healthy
+0,1,1,1,1,Migraine
+1,0,1,1,1,Migraine
+1,0,0,0,1,Viral Infection
+1,0,1,0,1,Viral Infection
+1,0,0,0,0,Healthy
+0,1,1,0,1,Viral Infection
+0,1,0,0,1,Viral Infection
